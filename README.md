@@ -14,7 +14,7 @@ Maintained fork of [minio/blake2b-simd](https://github.com/minio/blake2b-simd) (
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Provides pure Go BLAKE2b cryptographic hashing accelerated with SIMD vectorization for artifact deduplication and tamper-proof verification in Dark Gravity.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Provides pure Go BLAKE2b cryptographic hashing accelerated with SIMD vectorization for artifact deduplication and tamper-proof verification in Dark Gravity.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
